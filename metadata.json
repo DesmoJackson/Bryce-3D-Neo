@@ -1,0 +1,6 @@
+{
+  "name": "Bryce 3D Neo",
+  "description": "Agentische Neuauflage von Bryce 7 Pro — Interaktives 3D-Landschafts-, Atmosphären- und Hyperspace-Studio mit Echtzeit-Sprachagent und HD-PNG-Render-Export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
